@@ -1,0 +1,10 @@
+[build]
+  command = "npm run build"
+  publish = "out"
+
+# SPA fallback – hash routing works without this,
+# but just in case any direct path is hit
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
