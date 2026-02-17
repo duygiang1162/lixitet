@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Neo-Folk Tet 2026 - The Courtyard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;400;500;600;700&amp;family=Baloo+2:wght@400;500;600;700;800&amp;family=Nunito:wght@400;600;700;800&amp;family=Fredoka+One&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "tet-red": "#E63946",
+              "lucky-gold": "#FFD166",
+              "pop-teal": "#06D6A0",
+              "ink-blue": "#1D3557",
+              "paper-cream": "#F1FAEE",
+              "soft-pink": "#FFC8DD",
+              
+              // Mapped from provided theme config for compatibility
+              "primary": "#E63946", 
+              "background-light": "#F1FAEE", // Using paper cream as light bg
+              "background-dark": "#1D3557", // Using ink blue as dark bg
+            },
+            fontFamily: {
+              "display": ["Baloo 2", "cursive"],
+              "body": ["Nunito", "sans-serif"],
+              "numbers": ["Fredoka One", "cursive"],
+              "sans": ["Spline Sans", "sans-serif"], // Fallback
+            },
+            boxShadow: {
+              "hard": "4px 4px 0px #1D3557",
+              "hard-sm": "2px 2px 0px #1D3557",
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        /* Custom Texture for Dó Paper effect */
+        .bg-texture {
+            background-color: #E63946;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.1'/%3E%3C/svg%3E");
+        }
+        
+        .wheel-segment {
+            clip-path: polygon(100% 0, 50% 50%, 0 0);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-texture min-h-screen font-body text-ink-blue overflow-x-hidden selection:bg-pop-teal selection:text-ink-blue">
+<!-- Main Container -->
+<div class="relative mx-auto flex h-full min-h-screen w-full max-w-md flex-col justify-between overflow-hidden bg-transparent shadow-2xl">
+<!-- Decorative Background Clouds (Parallax Layers) -->
+<div class="absolute top-20 -left-12 w-48 opacity-20 pointer-events-none">
+<img alt="Stylized folk cloud pattern in background" class="w-full h-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCh8yEqPFATYfbEvVx47fQQZqmFRyiT3ZQyetFSoY0wxH-kE8HDmzYrjstBOhq9r_W4bEIsOA7jZLKciTddjd1HWg4GXMAnVZ63x6mICQrh2N6WHuOYFHFhhnO-8efbyt9c27QZFzKMxZ0MuGgsBDtaiduXyGNC3JDknSz_zLaamWz8yAX-IZNT4UJMfdwzcKeuEmyTaZ5bOLpzFQ-K_rdMVjxdmjDLTFrk29VX8xwS5BH4e-yrdsYIaXq2BkQJuviPS2qH-66hVvQP"/>
+</div>
+<div class="absolute top-40 -right-16 w-64 opacity-20 pointer-events-none">
+<img alt="Stylized folk cloud pattern in background" class="w-full h-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLilgW6WorKfIfC-Y3tjOppC1ickTFgvfFIEgZ2KMFBIGzPSwkZXG6KiPreH3F0tPO6HdB4h9Ste7wTE1kfK5v1-C6EAQHQlmfMdl3x7cKWPRB8RPxUC78ic9H7XR-eAQIeDMcB-qnACMcEVBbWtM6GvjGVB_DDUBbKD4YwPcVcAuFjYUSTbf-IIM-z7ZPkz2AuENN4_R_rcC1uGCQHAE6JOG8XS0WeiapKrl-bAy3CF1mCamBLLiw_rc2XoOmhd77TR7lqE-qrdD4"/>
+</div>
+<!-- Header -->
+<header class="relative z-20 flex items-center justify-between px-4 pt-6 pb-2">
+<!-- User Pill -->
+<div class="flex items-center gap-2 rounded-full border-2 border-ink-blue bg-paper-cream pl-1 pr-4 py-1 shadow-hard-sm">
+<div class="h-8 w-8 overflow-hidden rounded-full border border-ink-blue bg-lucky-gold">
+<img alt="User avatar showing a smiling cartoon face" class="h-full w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyoQ_w2DH1dTIcqtsyA-rIB884jCxNMDn9hjWmgnZ1nReCKeGq1v7icnggwTQ0LU7k290d8ohcHnWj8MqL13lnAZ0q9sbQvHqpUMV1DCtQX3Om0XqQzmlB_u1y_k54lLHgBqhy5cKfVUxN86WnY77W3wAoBsVZ8TfzpppTwsHO_53WaDbPKfnaXiOhAamXEmC23uV3xEQg5ECDhmg0w_lNS0B41x7I-3u4Ulw1-k88SWU_cVk_AL_g0GPzYR2JOjYXetVWY3cNf4hz"/>
+</div>
+<span class="font-display font-bold text-sm text-ink-blue truncate max-w-[80px]">Minh An</span>
+</div>
+<!-- Token Counter Pill -->
+<div class="flex items-center gap-2 rounded-full border-2 border-ink-blue bg-paper-cream px-3 py-1 shadow-hard-sm">
+<span class="material-symbols-outlined text-lucky-gold drop-shadow-sm" style="font-variation-settings: 'FILL' 1;">
+                    confirmation_number
+                </span>
+<span class="font-numbers text-lg text-ink-blue pt-1">5</span>
+<span class="font-bold text-xs uppercase text-ink-blue/70">Lượt</span>
+</div>
+</header>
+<!-- Main Content Area: The Wheel -->
+<main class="relative z-10 flex flex-1 flex-col items-center justify-center py-4">
+<!-- Wheel Container -->
+<div class="relative flex items-center justify-center mb-8">
+<!-- Pointer (Triangle) -->
+<div class="absolute -top-6 z-30 text-ink-blue drop-shadow-md">
+<svg fill="currentColor" height="40" viewbox="0 0 24 24" width="40">
+<path d="M12 22L2 5h20L12 22z" stroke="#F1FAEE" stroke-width="2"></path>
+</svg>
+</div>
+<!-- The Wheel -->
+<div class="relative h-[340px] w-[340px] overflow-hidden rounded-full border-[6px] border-ink-blue bg-ink-blue shadow-hard ring-4 ring-lucky-gold/50">
+<!-- Spinning Part -->
+<div class="absolute inset-0 h-full w-full rounded-full bg-paper-cream" style="transform: rotate(22.5deg);">
+<!-- Segments generated with conic-gradient for cleaner rendering than individual divs -->
+<div class="h-full w-full rounded-full" style="background: conic-gradient(
+                                #FFD166 0% 12.5%, 
+                                #F1FAEE 12.5% 25%, 
+                                #FFD166 25% 37.5%, 
+                                #F1FAEE 37.5% 50%, 
+                                #FFD166 50% 62.5%, 
+                                #F1FAEE 62.5% 75%, 
+                                #FFD166 75% 87.5%, 
+                                #F1FAEE 87.5% 100%
+                             );">
+</div>
+<!-- Icons on Wheel -->
+<div class="absolute inset-0 flex items-center justify-center">
+<!-- Items positioned absolutely based on rotation -->
+<!-- Item 1 -->
+<div class="absolute top-4 left-1/2 -translate-x-1/2 -rotate-0 transform text-ink-blue">
+<span class="material-symbols-outlined text-3xl font-bold">payments</span>
+</div>
+<!-- Item 2 -->
+<div class="absolute top-12 right-12 translate-x-1/4 -translate-y-1/4 rotate-45 transform text-ink-blue">
+<span class="material-symbols-outlined text-3xl font-bold">redeem</span>
+</div>
+<!-- Item 3 -->
+<div class="absolute top-1/2 right-4 -translate-y-1/2 translate-x-0 rotate-90 transform text-ink-blue">
+<span class="material-symbols-outlined text-3xl font-bold">stars</span>
+</div>
+<!-- Item 4 -->
+<div class="absolute bottom-12 right-12 translate-x-1/4 translate-y-1/4 rotate-[135deg] transform text-ink-blue">
+<span class="material-symbols-outlined text-3xl font-bold">sentiment_very_satisfied</span>
+</div>
+<!-- Item 5 -->
+<div class="absolute bottom-4 left-1/2 -translate-x-1/2 rotate-180 transform text-ink-blue">
+<span class="material-symbols-outlined text-3xl font-bold">payments</span>
+</div>
+<!-- Item 6 -->
+<div class="absolute bottom-12 left-12 -translate-x-1/4 translate-y-1/4 rotate-[225deg] transform text-ink-blue">
+<span class="material-symbols-outlined text-3xl font-bold">redeem</span>
+</div>
+<!-- Item 7 -->
+<div class="absolute top-1/2 left-4 -translate-y-1/2 translate-x-0 rotate-[270deg] transform text-ink-blue">
+<span class="material-symbols-outlined text-3xl font-bold">stars</span>
+</div>
+<!-- Item 8 -->
+<div class="absolute top-12 left-12 -translate-x-1/4 -translate-y-1/4 rotate-[315deg] transform text-ink-blue">
+<span class="material-symbols-outlined text-3xl font-bold">sentiment_very_satisfied</span>
+</div>
+</div>
+</div>
+<!-- Center Hub (Apricot Blossom) -->
+<div class="absolute left-1/2 top-1/2 flex h-16 w-16 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border-4 border-ink-blue bg-lucky-gold shadow-sm z-20">
+<span class="material-symbols-outlined text-tet-red text-4xl" style="font-variation-settings: 'FILL' 1;">
+                            local_florist
+                        </span>
+</div>
+</div>
+<!-- Chibi Mascot (Peeking) -->
+<div class="absolute -bottom-10 -left-6 z-20 w-32 h-32 animate-bounce" style="animation-duration: 3s;">
+<!-- Simple CSS/SVG Construction of a Chibi Horse Head -->
+<svg class="w-full h-full drop-shadow-lg" viewbox="0 0 100 100">
+<g transform="rotate(-10 50 50)">
+<!-- Ears -->
+<path d="M30 30 L40 10 L50 30 Z" fill="#FFC8DD" stroke="#1D3557" stroke-width="3"></path>
+<path d="M60 30 L70 10 L80 30 Z" fill="#FFC8DD" stroke="#1D3557" stroke-width="3"></path>
+<!-- Face -->
+<circle cx="55" cy="55" fill="#F1FAEE" r="35" stroke="#1D3557" stroke-width="3"></circle>
+<!-- Snout -->
+<ellipse cx="55" cy="65" fill="#FFC8DD" opacity="0.6" rx="15" ry="12"></ellipse>
+<!-- Eyes -->
+<circle cx="45" cy="50" fill="#1D3557" r="4"></circle>
+<circle cx="65" cy="50" fill="#1D3557" r="4"></circle>
+<!-- Smile -->
+<path d="M50 65 Q55 70 60 65" fill="none" stroke="#1D3557" stroke-linecap="round" stroke-width="2"></path>
+<!-- Mane -->
+<path d="M40 25 Q30 35 25 50 Q20 65 30 75" fill="none" stroke="#E63946" stroke-linecap="round" stroke-width="6"></path>
+</g>
+</svg>
+</div>
+</div>
+<!-- Game Title/Slogan -->
+<div class="relative z-10 text-center mb-2">
+<h1 class="font-display text-4xl font-extrabold text-lucky-gold drop-shadow-[2px_2px_0_rgba(29,53,87,1)] tracking-wide">
+                    VÒNG QUAY<br/>MAY MẮN
+                </h1>
+</div>
+</main>
+<!-- Bottom Action Area -->
+<div class="relative z-30 mt-auto flex flex-col gap-4 px-6 pb-6 pt-2">
+<!-- Spin Button -->
+<button class="group relative w-full overflow-hidden rounded-full border-[3px] border-ink-blue bg-pop-teal py-4 shadow-hard transition-all active:translate-x-1 active:translate-y-1 active:shadow-none">
+<!-- Button Glint -->
+<div class="absolute -left-10 top-0 h-full w-10 -skew-x-12 bg-white/30 blur-md transition-all duration-700 group-hover:left-[120%]"></div>
+<div class="flex items-center justify-center gap-2">
+<span class="font-display text-2xl font-black uppercase text-ink-blue tracking-wide">QUAY NGAY</span>
+<span class="material-symbols-outlined text-ink-blue animate-spin" style="animation-duration: 3s;">
+                        cached
+                    </span>
+</div>
+</button>
+<div class="text-center">
+<p class="font-body text-sm font-bold text-white/90">
+                    Cơ hội trúng <span class="text-lucky-gold">lì xì đến 500k</span> mỗi ngày!
+                </p>
+</div>
+</div>
+<!-- Bottom Navigation Bar (Component from prompt, styled to match) -->
+<div class="sticky bottom-0 z-40 w-full border-t-[3px] border-ink-blue bg-paper-cream px-4 pb-4 pt-2 shadow-[0_-4px_0_rgba(29,53,87,0.1)] rounded-t-xl">
+<div class="flex justify-around gap-2">
+<a class="flex flex-1 flex-col items-center justify-end gap-1 rounded-xl p-1 text-ink-blue transition-colors hover:bg-pop-teal/20" href="#">
+<div class="flex h-8 items-center justify-center rounded-full bg-pop-teal/20 w-12 border border-ink-blue text-ink-blue">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+</div>
+<p class="font-display text-xs font-bold leading-normal">Sân Đình</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 rounded-xl p-1 text-ink-blue/60 transition-colors hover:bg-pop-teal/20" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">account_balance_wallet</span>
+</div>
+<p class="font-display text-xs font-bold leading-normal">Túi Lộc</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 rounded-xl p-1 text-ink-blue/60 transition-colors hover:bg-pop-teal/20" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">leaderboard</span>
+</div>
+<p class="font-display text-xs font-bold leading-normal">Bảng Vàng</p>
+</a>
+</div>
+</div>
+</div>
+</body></html>
